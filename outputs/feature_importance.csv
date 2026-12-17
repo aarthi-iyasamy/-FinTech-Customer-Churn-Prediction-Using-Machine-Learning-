@@ -1,0 +1,31 @@
+feature,importance
+num__account_tenure_months,0.5113935316870878
+num__failed_payments_6m,0.37441422006121444
+num__days_since_last_login,0.31023055179211284
+num__support_tickets_6m,0.2655497976796336
+cat__risk_segment_High,0.21658592996400045
+cat__risk_segment_Medium,0.17549904096751276
+cat__risk_segment_Low,0.16495619900843952
+num__auto_save_enabled,0.15565338449719426
+cat__app_plan_Premium,0.09240506626532885
+num__monthly_spend_inr,0.09026231326384715
+cat__region_Metro,0.07881551158363806
+num__savings_features_used,0.07534970796344838
+num__spend_to_income,0.0667485600447408
+cat__employment_type_Student,0.06636403851289442
+num__balance_to_income,0.056456500186621794
+cat__region_Tier 2,0.05416677276289097
+num__inactive_30d,0.053460507553860614
+cat__region_Rural,0.04813619327871364
+cat__employment_type_Self-Employed,0.04610799307830364
+cat__employment_type_Salaried,0.042166816790860366
+cat__app_plan_Plus,0.04043955425541387
+num__monthly_transactions,0.04003934504847081
+cat__region_Tier 1,0.039023218944134054
+cat__employment_type_Unemployed,0.03354011845932891
+num__average_balance_inr,0.02880686143125787
+num__has_savings_goal,0.02752617759205737
+num__annual_income_inr,0.025519800102723134
+num__age,0.020609132947102777
+cat__app_plan_Basic,0.008975310508793459
+cat__employment_type_Gig/Contract,0.002770580089220022
