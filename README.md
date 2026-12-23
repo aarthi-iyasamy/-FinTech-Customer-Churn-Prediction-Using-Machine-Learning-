@@ -36,12 +36,55 @@ savings-churn-prediction/
 - Customers grouped into High, Medium and Low risk
 
 ## Results
-_Add your model comparison table, test scores and insights here._
+The data is highly imbalanced: **5% churned** and 95% stayed.
+
+### Model comparison (validation data)
+
+| Model | Precision | Recall | F1 | ROC-AUC | PR-AUC |
+|---|---|---|---|---|---|
+| Logistic Regression (selected) | | | | | |
+| Random Forest | | | | | |
+| Extra Trees | | | | | |
+
+### Test scores: Logistic Regression, threshold 0.85
+
+| Recall | Precision | F1 | ROC-AUC | PR-AUC |
+|---|---|---|---|---|
+| 0.14 | 0.34 | 0.20 | 0.74 | 0.18 |
+
+### Confusion matrix (approximate)
+
+| | Predicted stay | Predicted churn |
+|---|---|---|
+| **Actually stayed** | 18,728 | 272 |
+| **Actually churned** | 860 | 140 |
+
+### Key insights
+- High risk segment customers churn far more (12.3%) than Low (3.5%).
+- Churners average more failed payments (0.9 vs 0.4) and support tickets (1.0 vs 0.5).
+- Churners have shorter tenure (27.4 vs 36.9 months).
+- Auto-save users churn less (3.8% vs 5.7%).
+- Region, employment type and app plan show very little difference.
+- Risk levels: 843 High, 1,057 Medium, 98,100 Low.
+
+### Recommendations
+- Contact High risk customers first and resolve payment and support problems.
+- Encourage auto-save and savings goals, especially for newer customers.
+- Test retention offers on a small group before a wider rollout.
+
+### Limitations
+- The model currently finds only about 14% of churners.
+- The patterns are associations, not proven causes.
+- Churn scores use class weighting, so they are not true probabilities.
 
 ## Screenshots
-_Add dashboard screenshots here._
+<img width="1917" height="902" alt="image" src="https://github.com/user-attachments/assets/63025b73-e7ee-4dbf-a9db-117132fb299a" />
+<img width="1885" height="876" alt="image" src="https://github.com/user-attachments/assets/b4991c35-c49a-4b96-9064-82153e866686" />
+<img width="1915" height="870" alt="image" src="https://github.com/user-attachments/assets/d1a2bf10-e4c4-44ed-9747-1c90c48cb209" />
 
-## Observation
+
+
+## Observations in DETAIL:
 1) Churn rate is 5% ( 5.00% of customers churned and 95.00% stayed.)
 Since Churn rate is <40 --> The classes are imbalanced, so accuracy alone is not enough to judge a model
 
